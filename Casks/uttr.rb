@@ -1,6 +1,6 @@
 cask "uttr" do
-  version "0.6.0"
-  sha256 "da5ecb7baa5fc3ec543b31b8e05e856895972798ad3b8ba36198665b31ceff6b"
+  version "0.7.0"
+  sha256 "2f9cc81a09d7306319bd7f148bb950ee62467d4ad9b3f46f4e0830c2522722a8"
 
   url "https://github.com/ShishirAravindan/uttr/releases/download/v#{version}/uttr.zip"
   name "Uttr"
