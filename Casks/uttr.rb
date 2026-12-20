@@ -7,6 +7,7 @@ cask "uttr" do
   desc "Speech-to-text utility powered by Parakeet on the Neural Engine"
   homepage "https://github.com/ShishirAravindan/uttr"
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "uttr.app"
